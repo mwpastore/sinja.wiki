@@ -50,11 +50,11 @@ The default [DS.JSONAPISerializer](http://emberjs.com/api/data/classes/DS.JSONAP
     }
     ```
 
-    (Add `/* jshint unused:vars */` to the top of the file to ignore the JSHint warning.)
+    Add `/* jshint unused:vars */` to the top of the file to ignore the JSHint warning.
 
 ### Notes
 
-You can still, of course, customize the JSONAPI::Serializers in your Sinja application and the individual DS.JSONAPISerializer classes in your Ember application if you need to do anything gnarly. This just sets a high-performing default for the "happy path." 
+You can still, of course, customize the JSONAPI::Serializers in your Sinja application and the individual DS.JSONAPISerializer classes in your Ember application if you need to do anything gnarly. This just sets a high-performing "happy path" default. 
 
 ### Credit
 
