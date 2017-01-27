@@ -6,31 +6,15 @@ The default [DS.JSONAPISerializer](http://emberjs.com/api/data/classes/DS.JSONAP
 
 #### Sinja
 
-1. Add these methods to your base serializer to camelCase attribute and relationship names and singularize types while preserving the default link generation behavior:
+1. Write your base serializer like this to singularize types and camelCase attribute and relationship names while preserving the default link generation behavior:
 
     ```ruby
-    alias_method :type_for_link, :type
+    require 'jsonapi/ember_serializer'
 
-    def type
-      object.class.name.demodulize.underscore.dasherize
-    end
+    class BaseSerializer
+      include JSONAPI::EmberSerializer
 
-    alias_method :format_name_for_link, :format_name
-
-    def format_name(attribute_name)
-      attribute_name.to_s.camelize(:lower)
-    end
-
-    def self_link
-      "#{base_url}/#{type_for_link}/#{id}"
-    end
-
-    def relationship_self_link(attribute_name)
-      "#{self_link}/relationships/#{format_name_for_link(attribute_name)}"
-    end
-
-    def relationship_related_link(attribute_name)
-      "#{self_link}/#{format_name_for_link(attribute_name)}"
+      # ..
     end
     ```
 
