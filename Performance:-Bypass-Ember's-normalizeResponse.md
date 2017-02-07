@@ -38,7 +38,7 @@ The default [DS.JSONAPISerializer](http://emberjs.com/api/data/classes/DS.JSONAP
 
 ### Notes
 
-You can still, of course, customize the JSONAPI::Serializers in your Sinja application and the individual DS.JSONAPISerializer classes in your Ember application if you need to do anything gnarly. This just sets a high-performing "happy path" default. 
+You can still, of course, customize the JSONAPI::Serializers in your Sinja application and the individual DS.JSONAPISerializer classes in your Ember application if you need to do anything gnarly. This just sets a high-performing default for the "happy path." 
 
 Please note that all your [{json:api} includes](http://jsonapi.org/format/#fetching-includes) will have to be camelCase going forward to be compatible with this change. If your primary target is Ember, this shouldn't be a problem!
 
