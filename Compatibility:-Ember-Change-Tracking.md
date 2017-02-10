@@ -27,5 +27,6 @@ Fortunately, a great new Ember Addon was released recently that allows us to ach
 
 1. Follow the [ember-data-change-tracker](https://github.com/danielspaniel/ember-data-change-tracker) README to install the addon
 1. You may need to fine-tune the configuration for your use case, especially if you have multiple adapters and/or backends, or models with thousands of related resources, but in the simplest case:
-    * Set `trackHasMany` and `auto` to `true`
+    * Set `trackHasMany` to `true`
+    * Set `auto` to `true`
     * Add the `keepOnlyChanged` mixin to your application serializer
