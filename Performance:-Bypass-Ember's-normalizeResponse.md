@@ -34,7 +34,8 @@ The default [DS.JSONAPISerializer](http://emberjs.com/api/data/classes/DS.JSONAP
     }
     ```
 
-    Add `/* jshint unused:vars */` to the top of the file to ignore the JSHint warning.
+    Add `/* jshint unused:vars */` to the top of the file to ignore the JSHint warning, or `/* eslint no-unused-vars: ["error", { "argsIgnorePattern": "^_" }] */` to ignore the ESLint warning.
+
 
 ### Notes
 
