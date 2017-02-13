@@ -33,11 +33,10 @@ You may need to fine-tune the configuration for your use case, especially if you
 1. Follow the [ember-data-change-tracker](https://github.com/danielspaniel/ember-data-change-tracker) README to install the addon
     1. Set `trackHasMany` and `auto` to `true` 
     1. Add the very simple `keepOnlyChanged` [mixin](https://github.com/danielspaniel/ember-data-change-tracker/blob/master/addon/mixins/keep-only-changed.js) to your application serializer
-1. Enable the `ds-check-should-serialize-relationships` feature flag (i.e. set it to `true`)
 1. Add this method to your application serializer:
 
     ```javascript
-    shouldSerializeHasMany({ record }, key, _relationship) {
+    _shouldSerializeHasMany({ record }, key, _relationship) {
       return this._canSerialize(key) && this.keepValue(record, key);
     }
     ```
